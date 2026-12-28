@@ -11,8 +11,9 @@ Reusable GitHub Actions workflows (`workflow_call`) for Bjoern Borchers's Home A
 |---|---|
 | `.github/workflows/lint.yml` | Validates an add-on's `config.yaml` via `frenck/action-addon-linter` |
 | `.github/workflows/commitlint.yml` | Checks commit messages against Conventional Commits |
-| `.github/workflows/release-drafter.yml` | Maintains a draft release with an automatically computed next version |
 | `.github/workflows/build-deploy.yml` | Builds an add-on multi-arch, pushes it to GHCR, and notifies `ha-addons` via `repository_dispatch` |
+
+Versioning and release notes are managed by semantic-release in the individual add-on build repositories.
 
 Example call from a build repo:
 
